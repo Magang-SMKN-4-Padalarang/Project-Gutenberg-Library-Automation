@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Downloaded books
+output/books/*
+!output/books/.gitkeep
+
+# Generated documents
+output/details/*
+
+# Cache
+.pytest_cache/
